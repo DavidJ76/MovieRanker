@@ -88,6 +88,7 @@ app.use(
 
 // GET /api/profile
 app.use("/api/profile", profileRoutes);
+app.use("/api/recommendations", require("./routes/recommendations"));
 app.use("/api/tmdb", tmdbRoutes);
 // ==========================================
 // 7. SERVE FRONTEND FILES

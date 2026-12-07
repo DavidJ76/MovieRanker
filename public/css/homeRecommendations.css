@@ -1,0 +1,5 @@
+.mr-home .mr-recommendation-reason { color: var(--muted, #b7aace); font-size: 13px; line-height: 1.5; margin: 0 0 16px; overflow-wrap: anywhere; }
+.mr-home .mr-recommendation-privacy { color: var(--muted, #b7aace); font-size: 12px; margin: 12px 0 0; line-height: 1.5; }
+.mr-home .mr-recommendation-privacy[hidden], .mr-home #recommendationList .mr-poster-placeholder[hidden] { display: none !important; }
+.mr-home .mr-recommendation-privacy label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+.mr-home .mr-recommendation-privacy input { accent-color: #9f7aea; }

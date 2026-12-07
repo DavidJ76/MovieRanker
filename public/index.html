@@ -7,6 +7,7 @@
   <meta name="description" content="Discover five trending movies from TMDB and the MovieRanker community's top ten rated films.">
   <title>MovieRanker — Trending &amp; Top 10</title>
   <link rel="stylesheet" href="/css/style.css?v=search1">
+  <link rel="stylesheet" href="/css/homeRecommendations.css">
 </head>
 <body class="mr-home">
   <header class="site-header">
@@ -66,6 +67,17 @@
       <div id="trendingList" class="mr-trending-grid" aria-label="Five trending movies"></div>
     </section>
 
+    <section id="recommendations" class="mr-section" aria-labelledby="recommendationHeading">
+      <div class="mr-section-top">
+        <div>
+          <h2 id="recommendationHeading">Recommended <span>for you</span></h2>
+          <p class="mr-section-subtitle">Five AI-picked movies based on your taste.</p>
+        </div>
+      </div>
+      <p id="recommendationStatus" class="mr-status" role="status" aria-live="polite">Loading recommendations…</p>
+      <div id="recommendationList" class="mr-trending-grid" aria-label="Personalized movie recommendations"></div>
+    </section>
+
     <section id="leaderboard" class="mr-section mr-leaderboard-section" aria-labelledby="top10Heading">
       <div class="mr-section-top">
         <div>
@@ -84,5 +96,6 @@
 
   <script defer src="/js/account.js"></script>
   <script defer src="/js/home.js?v=search1"></script>
+  <script defer src="/js/homeRecommendations.js"></script>
 </body>
 </html>
