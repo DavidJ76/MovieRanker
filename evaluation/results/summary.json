@@ -1,0 +1,18 @@
+{
+  "model": "gpt-5.4-mini",
+  "source": "MovieLens Latest Small ratings.csv (selected movies mapped by movielens_catalog)",
+  "method": "chronological withheld-rated-candidates re-ranking; 20 withheld labelled movies per user; 5 selections; relevance=MovieLens rating>=4/5",
+  "knownRatingsScale": "MovieLens 0.5-5 stars converted to MovieRanker 1-10 by multiplying by two",
+  "reviewsTested": false,
+  "evaluatedUsers": 10,
+  "labelledTestRecords": 200,
+  "meanPrecisionAt5": 0.66,
+  "meanRecallAt5": 0.30053113553113553,
+  "meanLatencyMs": 2744.2,
+  "inputTokens": 24716,
+  "outputTokens": 2180,
+  "estimatedCostUSD": null,
+  "estimatedCostPer100RequestsUSD": null,
+  "failures": [],
+  "generatedAt": "2026-12-07T23:12:25.230Z"
+}
