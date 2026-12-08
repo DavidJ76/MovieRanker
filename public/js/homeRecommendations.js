@@ -60,7 +60,7 @@
         method: "POST",
         cache: "no-store",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ includeReviews: false }),
+        body: JSON.stringify({ includeReviews: true }),
       });
       const data = await response.json();
       if (requestVersion !== version) return;
